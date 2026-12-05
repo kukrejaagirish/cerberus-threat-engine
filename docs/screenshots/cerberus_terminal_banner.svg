@@ -1,0 +1,1 @@
+cd /home/daytona/workspace/cerberus-threat-engine && python3 -c "import sys; sys.stdout.write(open('docs/screenshots/cerberus_terminal_banner.svg').read())"
