@@ -22,6 +22,16 @@ In digital banking and instant credit ecosystems, domain spoofing is the primary
 
 ---
 
+## 📸 Live Terminal Operations
+
+### CERBERUS Threat Engine & Initialization
+![CERBERUS Terminal Launch](https://airtap.ai/files/blob_dV97FMf66mIShVdl4eVNmAQbb4bS/cerberus_terminal_banner.png)
+
+### Threat Intelligence & Compliance Assessment Dashboard
+![CERBERUS Threat Matrix](https://airtap.ai/files/blob_PKxKGfZkzk1wyXKPTdx27txtqBCE/cerberus_threat_matrix.png)
+
+---
+
 ## 🚀 Key Features
 
 - **Recursive SPF Graphing**: Recursively traverses SPF delegation chains to identify orphaned vendors or untrusted foreign relays.
